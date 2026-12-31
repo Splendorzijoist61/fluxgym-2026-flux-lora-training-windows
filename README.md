@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="FluxGym 2026 logo" width="96"></p>
 <h1 align="center">FluxGym 2026</h1>
 <p align="center">Dead-simple web UI for training FLUX LoRA on 12, 16 or 20 GB VRAM GPUs, with the Kohya sd-scripts trainer underneath</p>
+<p align="center"><b>FluxGym 2026 2026.07 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -143,6 +144,14 @@ Both are files shipped in the project repository: screenshot.png, the main page 
 The repository was last pushed on 28 July 2026 (commit 06670734, a merge adding a triton-windows build) and is not archived. Development is steadier than daily, so pin the version you install and check the repository before a new training round.
 
 </details>
+
+<details>
+<summary>Where can I download FluxGym 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the FluxGym 2026 2026.07 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: fluxgym 2026 free download, fluxgym 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
