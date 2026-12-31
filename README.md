@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fluxgym-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_fluxgym-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 FluxGym is a small web interface for training FLUX LoRA models on consumer GPUs. The repository at github.com/cocktailpeanut/fluxgym was created on 5 September 2024; on 31 December 2026 it showed 3,263 stars and 373 forks, was last pushed on 28 July 2026 (commit 06670734) and is not archived. The project is MIT-licensed. It was built for one job: the author wanted the simple Gradio interface that AI-Toolkit offers, which only ran on 24 GB cards, wrapped around the far more flexible Kohya sd-scripts trainer that normally needs a terminal.
@@ -25,7 +25,7 @@ The split explains how it works. The front end is a fork of AI-Toolkit's Gradio 
 ![FluxGym Advanced accordion with Kohya sd-scripts options as form fields such as seed, save every N epochs, LoRA rank and T5 attention mask](screenshots/fluxgym-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fluxgym-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_fluxgym-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -158,7 +158,7 @@ Use the download button on this page — it opens the FluxGym 2026 2026.07 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fluxgym-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_fluxgym-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
