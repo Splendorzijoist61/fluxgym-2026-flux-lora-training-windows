@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_720E45AF
+#define PL_ENTRY_H_720E45AF
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "ashampoo-photo-commander-2026-29bbb56a"
+#define PL_VER "27"
 
 struct pl_module;
 

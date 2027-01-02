@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Ashampoo Photo Commander 2026 logo" width="96"></p>
 <h1 align="center">Ashampoo Photo Commander 2026</h1>
 <p align="center">Photo manager and editor for Windows with 200+ tools, batch conversion and 4K slideshows</p>
+<p align="center"><b>Ashampoo Photo Commander 2026 27 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated January 2027</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-27-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_ashampoo-photo-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,13 +22,14 @@ The rest is the usual mix: collages, cards and frames from templates, 4K slidesh
 
 ## Screenshots
 
-![Ashampoo Photo Commander Pro 27 startup screen with the product name and version](screenshots/ashampoo_photo_commander_2026_startup.png)
+![Ashampoo Photo Commander Pro 27 startup screen with the product name and version](screenshots/ashampoo-photo-commander-2026-1.png)
 
 <p align="center">
   <a href="https://software-expert.cv/download_ashampoo-photo-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Viewer and organizer in one window:** Thumbnails, a filmstrip and a full-screen viewer share the same layout, and files can be grouped by capture date, time, file name or folder.
 - **Local portrait detection:** Selfies, single portraits, couple shots and group photos are classified on the machine, without uploading images to a cloud service.
@@ -37,7 +41,14 @@ The rest is the usual mix: collages, cards and frames from templates, 4K slidesh
 - **Batch processing:** Convert a whole library between formats, change size and aspect ratio, add watermarks or frames and rotate or mirror in a single run.
 - **Geotagging and metadata:** EXIF and IPTC data can be read, edited and used for filtering, and coordinates can be written to shots that carry none.
 
-## How it works
+## What's new in 27
+
+- **Viewer and organizer in one window**
+- **Local portrait detection**
+- **Four-way duplicate finder**
+- **JPEG XL and AVIF support**
+
+## How to install
 
 1. Press the download button on this page and save the Ashampoo installer for Windows from the landing page.
 2. Run the setup, sign in with an Ashampoo account if the installer asks for one, and let it finish. The package installs through the Ashampoo App.
@@ -108,6 +119,14 @@ No. It covers crops, colour, retouching, layers-free composite work, collages an
 
 </details>
 
+<details>
+<summary>Where can I download Ashampoo Photo Commander 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Ashampoo Photo Commander 2026 27 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: ashampoo photo commander 2026 free download, ashampoo photo commander 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -115,6 +134,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cv/download_ashampoo-photo-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
