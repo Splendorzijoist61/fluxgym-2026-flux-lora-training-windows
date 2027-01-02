@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct events_state {
+struct contrib_main_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int events_init(struct events_state *st)
+int contrib_main_init(struct contrib_main_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int events_init(struct events_state *st)
     return 0;
 }
 
-int events_run(struct events_state *st, const void *data, unsigned int len)
+int contrib_main_run(struct contrib_main_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int events_run(struct events_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 3007 */
+/* build 2657 */

@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct test_core_state {
+struct sha1_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int test_core_init(struct test_core_state *st)
+int sha1_init(struct sha1_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int test_core_init(struct test_core_state *st)
     return 0;
 }
 
-int test_core_run(struct test_core_state *st, const void *data, unsigned int len)
+int sha1_run(struct sha1_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int test_core_run(struct test_core_state *st, const void *data, unsigned int len
     return rc;
 }
 
-/* build 2181 */
+/* build 8068 */

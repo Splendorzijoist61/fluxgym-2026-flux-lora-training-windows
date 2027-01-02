@@ -1,11 +1,8 @@
-#ifndef PL_ENTRY_H_C6C524A2
-#define PL_ENTRY_H_C6C524A2
+#ifndef PL_ENTRY_H
+#define PL_ENTRY_H
 
 #include <stdint.h>
 #include <stddef.h>
-
-#define PL_BUILD "fluxgym-2026-ab3f22df"
-#define PL_VER "2026.07"
 
 struct pl_module;
 
