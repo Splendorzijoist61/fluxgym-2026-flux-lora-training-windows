@@ -1,5 +1,5 @@
-== 27 (2026-12-19) ==
+Changes in this build
 
-- smoothed seeking on network streams
-- updated translations
-- reduced startup time
+- sync with upstream
+- build fixes for Windows 11 24H2
+- minor cleanups
